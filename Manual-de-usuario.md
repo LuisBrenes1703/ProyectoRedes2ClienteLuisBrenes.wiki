@@ -10,6 +10,7 @@ Se inserta la ip del server
 
 ![](https://github.com/LuisBrenes1703/ProyectoRedesCliente/blob/master/InsertarIp.png)
 
+
 si desea cargar archivos al servidor guarde el archivo en su proyecto luego en la carpeta de usuarios busca su nombre y los archivos cargados en esa carpeta se subirán automáticamente en el servidor
 
 
@@ -27,6 +28,13 @@ Se realice el login del cliente:
 ![](https://github.com/LuisBrenes1703/ProyectoRedesCliente/blob/master/Login.png)
 
 
+Carpeta de usuarios:
+
+![](https://github.com/LuisBrenes1703/ProyectoRedes2ClienteLuisBrenes/blob/master/Usuarios.png)
+
+
+Carpeta del cliente
+![](https://github.com/LuisBrenes1703/ProyectoRedes2ClienteLuisBrenes/blob/master/Luis2.png)
 
 
 Construido con el id Neat Beans en lenguaje de programación java, se utilizo la libreria jdom al igual que los servidores de la base de datos de mysql que nos brinda la Universidad de Costa Rica.
