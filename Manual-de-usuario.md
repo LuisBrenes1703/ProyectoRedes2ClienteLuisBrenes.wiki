@@ -37,6 +37,8 @@ Carpeta del cliente
 ![](https://github.com/LuisBrenes1703/ProyectoRedes2ClienteLuisBrenes/blob/master/Luis2.png)
 
 
+Los archivos modificados en esa carpeta se guardaran de inmediato en el servidor
+
 Construido con el id Neat Beans en lenguaje de programación java, se utilizo la libreria jdom al igual que los servidores de la base de datos de mysql que nos brinda la Universidad de Costa Rica.
 
 
