@@ -1,0 +1,5 @@
+Es una interfaz sencilla la cual se encargara de registrar usuarios y mostrar la ip que debe insertar el cliente para poder conectarse a este servidor Nombre del proyecto ProyectoRedesServer: Esta parte del proyecto es la que se encarga de recibir solicitudes y enviar archivos que se le solicitan al esto mediante el uso de sockets para realizar este proyecto se utilizaron librerias como jdom, ademas de tener que hacer lectura y escritura de archivos de cualquier tipo.
+
+El proyecto consta de una sola interfaz la cual sirve para mostrar la ip del server y poder hacer login de lo clientes que luego van a hacer request sobre este server construido con el id Neat Beans en lenguaje de programación java, se utilizo la libreria jdom al igual que los servidores de la base de datos de mysql que nos brinda la Universidad de Costa Rica.
+
+Esta es la versión dos del proyecto y se mantiene igual a la anterior debido a que lo único que cambio es que ahora las procesos se realizan de manera automática en el cliente sin que se realice le uso de una interfaz
