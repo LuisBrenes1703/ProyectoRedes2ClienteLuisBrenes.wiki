@@ -10,6 +10,8 @@ Se inserta la ip del server
 
 ![](https://github.com/LuisBrenes1703/ProyectoRedesCliente/blob/master/InsertarIp.png)
 
+si desea cargar archivos al servidor guarde el archivo en su proyecto luego en la carpeta de usuarios busca su nombre y los archivos cargados en esa carpeta se subirán automáticamente en el servidor
+
 
 
 Se carga la opción que se deseea hacer en este caso se escoge la de cargar jugador por un error en el nombre.
